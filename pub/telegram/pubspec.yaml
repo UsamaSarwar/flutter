@@ -1,6 +1,6 @@
 name: telegram
 description: A comprehensive Telegram utility for Flutter with URL schemes, Bot API integration, media sharing, chat management, and Web App support.
-version: 1.0.0
+version: 1.0.1
 homepage: https://www.usama.dev
 repository: https://github.com/UsamaSarwar/flutter/tree/main/pub/telegram
 

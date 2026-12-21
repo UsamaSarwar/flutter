@@ -1,3 +1,7 @@
+## 1.0.1
+
+- README: removed the Buy Me a Coffee badge and button
+
 ## 1.0.0 - Major Release 🚀
 
 ### Added

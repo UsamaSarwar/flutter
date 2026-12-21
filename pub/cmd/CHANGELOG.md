@@ -1,3 +1,7 @@
+## 1.1.1
+
+- README: removed the Buy Me a Coffee badge and button
+
 ## 1.1.0
 
 ### 🤖 AI Agents: Dart and Flutter MCP and Skills

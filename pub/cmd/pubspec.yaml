@@ -1,7 +1,7 @@
 name: cmd
 description: Ready-made Flutter CLI scripts with an interactive dialer, plus one-command setup for the Dart and Flutter MCP server and official agent skills.
 
-version: 1.1.0
+version: 1.1.1
 homepage: https://www.usama.dev/project/cmd
 repository: https://github.com/UsamaSarwar/flutter/tree/main/pub/cmd
 issue_tracker: https://github.com/UsamaSarwar/flutter/issues
