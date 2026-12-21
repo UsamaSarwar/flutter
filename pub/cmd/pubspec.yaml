@@ -1,8 +1,10 @@
 name: cmd
-description: A comprehensive command line toolkit for Flutter developers with interactive scripts, app signing utilities, performance testing, and platform-specific tools. Includes a modern dialer interface for easy script management.
+description: Ready-made Flutter CLI scripts with an interactive dialer, plus one-command setup for the Dart and Flutter MCP server and official agent skills.
 
-version: 1.0.2
-homepage: https://github.com/UsamaSarwar/flutter/tree/main/pub/cmd
+version: 1.1.0
+homepage: https://www.usama.dev/project/cmd
+repository: https://github.com/UsamaSarwar/flutter/tree/main/pub/cmd
+issue_tracker: https://github.com/UsamaSarwar/flutter/issues
 
 environment:
   sdk: '>=3.4.3 <4.0.0'
@@ -16,6 +18,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^4.0.0
+  skills_lint: ^0.5.5
 
 screenshots:
   - description: "Flutter CMD Toolkit"
@@ -23,7 +26,7 @@ screenshots:
 
 topics:
   - flutter
-  - cmd
-  - build
-  - testing
+  - cli
   - developer-tools
+  - mcp
+  - ai

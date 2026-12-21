@@ -1,7 +1,7 @@
 part of 'install.dart';
 
 /// Integrating Scripts into the code
-List<String> scripts = [
+const List<String> scripts = [
   // Main dialer interface
   'dialer.sh',
 
@@ -30,6 +30,9 @@ List<String> scripts = [
   // Platform-specific scripts
   'macos_utils.sh',
   'windows_utils.sh',
+
+  // AI agents: Dart and Flutter MCP server, skills and rules
+  'ai.sh',
 
   /// Add further scripts here...
 ];

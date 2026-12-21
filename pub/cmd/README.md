@@ -1,210 +1,174 @@
 [![cmd](https://img.shields.io/pub/v/cmd.svg?label=cmd&color=blue)](https://pub.dev/packages/cmd)
 [![Points](https://img.shields.io/pub/points/cmd)](https://pub.dev/packages/cmd/score)
-[![Popularity](https://img.shields.io/pub/popularity/cmd)](https://pub.dev/packages/cmd/score)
 [![Likes](https://img.shields.io/pub/likes/cmd)](https://pub.dev/packages/cmd/score)
+[![Dart MCP](https://img.shields.io/badge/Dart_MCP-ready-0175C2?logo=dart&logoColor=white)](#-ai-agents-dart-and-flutter-mcp-and-skills)
+[![Agent Skills](https://img.shields.io/badge/Agent_Skills-included-8A60F0)](#-package-skills)
 [![Telegram](https://img.shields.io/badge/Telegram--blue?logo=telegram&logoColor=white)](https://t.me/UsamaSarwar)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp--tgreen?logo=whatsapp&logoColor=white)](https://wa.me/923100007773)
 [![Contribute Now](https://img.shields.io/badge/Contribute--blue?logo=Github&logoColor=white)](https://github.com/UsamaSarwar/flutter/blob/main/pub/cmd/CONTRIBUTING.md)
 [![Donate Now](https://img.shields.io/badge/Donate--blue?logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/UsamaSarwar)
 
-<img align="left" alt="flutter cmd" src="https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/assets/path.png" height="auto" width ="30%"/>
-<p align="justify">
-Flutter, a mobile development UI kit managed by Google comes with the handy CLI (Command Line Interface). It lets you do the same tasks that you perform using IDE. CMD package helps you quickly running the common CLI commands that are used in almost all Flutter projects by running pre-written scripts. Flutter developers find it difficult to type commands again and again and sometimes you need to run a series of commands one after another. This is where CMD package is helpful. Flutter's <b>cmd</b> package helps developers to save time by running scripts for performing the below operations:
-</p>
+# cmd
 
-<img align="right" alt="flutter cmd" src="https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/assets/coding.gif" height="auto" width ="150"/>
+**Ready-made Flutter CLI scripts with an interactive dialer, plus one-command setup for the Dart and Flutter MCP server and official agent skills.**
 
-## ✨ Features
+Stop retyping `flutter clean && flutter pub get && flutter build appbundle`. `cmd` copies 16 plain Bash scripts into your project. Run them from a numbered menu, call them directly with a subcommand, or let your AI agent run them for you.
 
-### 🎯 Interactive Dialer Interface
-- Modern terminal-based menu system
-- Easy navigation between script categories
-- Color-coded interface for better UX
+<img align="right" alt="flutter cmd" src="https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/assets/coding.gif" height="auto" width="150"/>
 
-### 🏥 Environment & Doctor
-- [flutter doctor](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/doctor.sh) - Advanced environment checking
-- Channel management and version control
-- Configuration management
+- 🎯 **Interactive dialer**: 11 menus instead of a cheat sheet
+- 🔨 **Build and sign**: APK, App Bundle, iOS, web, macOS, Windows and Linux, plus Android and iOS signing
+- 🧪 **Test and profile**: unit, widget and integration tests, coverage, startup and size analysis
+- ☁️ **Deploy**: Firebase Hosting and Google Cloud Storage CORS
+- 🤖 **AI ready**: Dart and Flutter MCP server, official Flutter and Dart skills, and the hot reload rule in one menu
+- 📚 **Ships its own agent skills**, so agents know how to use these scripts
 
-### 🏃 Run & Debug
-- [flutter run](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/run.sh) - Enhanced run commands
-- Device selection and management
-- Flavor and architecture support
-- Performance monitoring options
-
-### 🔨 Build & Deploy
-- [flutter build](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/build.sh) - Cross-platform building
-- [firebase deploy](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/deploy.sh) - Firebase deployment
-- Automated build pipelines
-- Size analysis and optimization
-
-### 🔐 App Signing
-- **NEW!** [Android app signing](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/android_signing.sh) - Complete Android signing workflow
-- **NEW!** [iOS app signing](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/ios_signing.sh) - iOS provisioning and certificates
-- Keystore management and security
-
-### 🧪 Testing & Analysis
-- **NEW!** [Comprehensive testing](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/testing.sh) - Unit, widget, integration tests
-- **NEW!** [Performance testing](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/performance.sh) - Memory, CPU, startup profiling
-- Code analysis and formatting
-- Coverage reporting
-
-### 🧹 Maintenance
-- [flutter clean](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/clean.sh) - Deep cleaning utilities
-- [flutter pub](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/pub.sh) - Package management
-- Cache management and optimization
-
-### 🔧 Setup & Tools
-- **NEW!** [Project setup](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/setup.sh) - Quick project initialization
-- State management setup (Provider, Bloc, Riverpod)
-- Firebase integration
-- Environment configuration
-
-### 🖥️ Platform-Specific Tools
-- **NEW!** [macOS utilities](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/macos_utils.sh) - Xcode, CocoaPods, Simulator management
-- **NEW!** [Windows utilities](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/windows_utils.sh) - Visual Studio, MSBuild, package management
-
-### ☁️ Cloud & Deploy
-- [firebase deploy](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/deploy.sh) - Firebase hosting deployment
-- [gsutil cors](https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/cmd/cors_gcs.sh) - Google Cloud Storage configuration
-
-## Installation
-
-Add **cmd** as dev_dependency by running the command below:
+## 📦 Installation
 
 ```bash
 flutter pub add -d cmd
-```
-
-**OR**
-
-Add **cmd** this in your `pubspec.yaml`:
-
-```yaml
-dev_dependencies:
-  cmd:
-```
-
-Run the following commands below to install **cmd**:
-
-```bash
-flutter pub get
 dart run cmd:install
 ```
 
-In your project root directory you will find a folder **cmd** that contains all available scripts.
-
-<img align="right" alt="FAQs" src="https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/assets/faq.png" height="auto" width ="30%"/>
+The scripts land in a `cmd/` folder at your project root. They come from the version you installed, so they work offline and stay in step with the package. Commit them, read them, edit them.
 
 ```bash
-├── project
-│   ├── cmd
-│   │   ├── dialer.sh              # 🎯 Interactive main menu
-│   │   ├── doctor.sh              # 🏥 Environment checking
-│   │   ├── run.sh                 # 🏃 Run & debug utilities
-│   │   ├── build.sh               # 🔨 Build for all platforms
-│   │   ├── clean.sh               # 🧹 Deep cleaning
-│   │   ├── pub.sh                 # 📦 Package management
-│   │   ├── android_signing.sh     # 🔐 Android signing
-│   │   ├── ios_signing.sh         # 🍎 iOS signing
-│   │   ├── testing.sh             # 🧪 Testing & analysis
-│   │   ├── performance.sh         # ⚡ Performance testing
-│   │   ├── setup.sh               # 🔧 Project setup
-│   │   ├── deploy.sh              # 🚀 Firebase deployment
-│   │   ├── cors_gcs.sh            # ☁️ Google Cloud Storage
-│   │   ├── macos_utils.sh         # 🍎 macOS utilities
-│   │   └── windows_utils.sh       # 🪟 Windows utilities
+├── cmd
+│   ├── dialer.sh              # 🎯 Interactive main menu
+│   ├── ai.sh                  # 🤖 MCP server, agent skills and rules
+│   ├── doctor.sh              # 🏥 Environment checks
+│   ├── run.sh                 # 🏃 Run and debug
+│   ├── build.sh               # 🔨 Build for every platform
+│   ├── clean.sh               # 🧹 Deep cleaning
+│   ├── pub.sh                 # 📦 Package management
+│   ├── android_signing.sh     # 🔐 Android signing
+│   ├── ios_signing.sh         # 🍎 iOS signing
+│   ├── testing.sh             # 🧪 Testing and coverage
+│   ├── performance.sh         # ⚡ Performance profiling
+│   ├── setup.sh               # 🔧 Project setup
+│   ├── deploy.sh              # 🚀 Firebase deployment
+│   ├── cors_gcs.sh            # ☁️ Google Cloud Storage CORS
+│   ├── macos_utils.sh         # 🍎 macOS and Xcode tools
+│   └── windows_utils.sh       # 🪟 Windows tools
 ```
 
-## Usage
+## 🎯 Usage
 
-### 🎯 Interactive Dialer (Recommended)
-
-Navigate to your project's cmd directory and run the main dialer:
+Open the menu:
 
 ```bash
-cd cmd
-./dialer.sh
+bash cmd/dialer.sh
 ```
 
-The dialer provides an intuitive menu system with categories:
-- 🏥 Environment & Doctor
-- 🏃 Run & Debug  
-- 🔨 Build & Deploy
-- 🧹 Clean & Maintenance
-- 📦 Package Management
-- 🔐 App Signing
-- 🧪 Testing & Analysis
-- ⚡ Performance
-- 🔧 Setup & Tools
-- ☁️ Cloud & Deploy
+```text
+ 1. 🏥 Environment & Doctor     - Check Flutter setup and environment
+ 2. 🏃 Run & Debug              - Run Flutter apps with various options
+ 3. 🔨 Build & Deploy           - Build apps for different platforms
+ 4. 📦 Package Management       - Manage dependencies and packages
+ 5. 🧹 Clean & Maintenance      - Clean project and cache
+ 6. 🔐 App Signing              - Android and iOS signing tools
+ 7. 🧪 Testing & Analysis       - Run tests and performance analysis
+ 8. 🛠️  Platform Utilities       - Platform-specific tools
+ 9. ⚙️  Setup & Configuration    - Project setup and configuration
+10. ☁️  Cloud & Deployment       - Firebase and cloud deployment
+11. 🤖 AI Agents                - Dart and Flutter MCP server and skills
+```
 
-### 📱 Individual Scripts
-
-You can also run individual scripts directly:
+Or skip the menu and pass a subcommand. This is also how CI and AI agents use `cmd`:
 
 ```bash
-# Make scripts executable (first time only)
-chmod +x *.sh
-
-# Run specific scripts
-./doctor.sh          # Environment check
-./build.sh           # Build for platforms
-./testing.sh         # Run tests
-./android_signing.sh # Sign Android apps
-./setup.sh           # Setup new projects
+bash cmd/clean.sh full
+bash cmd/build.sh android-bundle
+bash cmd/testing.sh coverage
 ```
 
-## Usage in VS Code 🧑🏻‍💻
+| Script | Subcommands |
+| :--- | :--- |
+| `doctor.sh` | `basic`, `verbose`, `version`, `upgrade`, `channel`, `config` |
+| `run.sh` | `debug`, `release`, `profile`, `device`, `web`, `flavor`, `restart` |
+| `build.sh` | `android-apk`, `android-bundle`, `ios`, `web`, `macos`, `windows`, `linux`, `all` |
+| `clean.sh` | `basic`, `deep`, `ios`, `android`, `pub`, `full`, `reinstall` |
+| `pub.sh` | `get`, `upgrade`, `add`, `remove`, `deps`, `dry-run`, `publish`, `validate` |
+| `testing.sh` | `unit`, `widget`, `integration`, `all`, `coverage`, `watch`, `report`, `template` |
+| `performance.sh` | `profile`, `startup`, `frames`, `size`, `memory`, `report`, `benchmark`, `devices` |
+| `android_signing.sh` | `generate`, `configure`, `sign-apk`, `verify`, `build-apk`, `build-bundle`, `keystore-info` |
+| `ios_signing.sh` | `list-certs`, `list-profiles`, `show-settings`, `auto-sign`, `manual-sign`, `build`, `export` |
+| `deploy.sh` | `init`, `build`, `deploy`, `custom`, `preview`, `history`, `rollback` |
+| `cors_gcs.sh` | `auth`, `project`, `cors`, `cors-file`, `view-cors`, `remove-cors`, `list` |
+| `setup.sh` | `project`, `environment`, `platform`, `deps`, `ide`, `git` |
+| `macos_utils.sh` | `xcode`, `simulators`, `tools`, `system`, `clean`, `certificates` |
+| `windows_utils.sh` | `vs`, `tools`, `flutter`, `system`, `env`, `packages`, `network` |
+| `ai.sh` | `check`, `mcp`, `skills`, `package-skills`, `update`, `rules`, `plugin-claude`, `plugin-codex`, `plugin-antigravity`, `all` |
 
-- Install [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner) Extension
-- Right click on Script you want to execute and select `Run Code`
-- Alternatively use these short keys <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd> when the script is opened.
+## 🤖 AI Agents: Dart and Flutter MCP and Skills
 
-## What's New in v1.0.0 🎉
+`cmd/ai.sh` follows the official [Get started developing with AI](https://docs.flutter.dev/ai/get-started) guide, so your agent gets live analyzer errors, hot reload, tests and widget inspection from the [Dart and Flutter MCP server](https://github.com/dart-lang/ai/tree/main/pkgs/dart_mcp_server), and step-by-step skills from the Flutter and Dart teams.
 
-### 🎯 Interactive Dialer Interface
-- Modern terminal-based navigation
-- Color-coded menus and feedback
-- Intuitive categorization
+```bash
+bash cmd/ai.sh          # menu
+bash cmd/ai.sh all      # MCP for every client, all skills and the hot reload rule
+```
 
-### 🔐 Complete App Signing Solution
-- Android keystore creation and management
-- iOS provisioning and certificate handling
-- Automated signing configuration
+| Option | What it does |
+| :--- | :--- |
+| `check` | Checks Dart 3.9+ (`dart mcp-server`), Node and npx, agent CLIs, configured clients and installed skills |
+| `mcp [client]` | Adds the Dart MCP server for `claude`, `cursor`, `vscode`, `gemini` or `all` |
+| `skills` | Installs the official [Flutter skills](https://github.com/flutter/agent-plugins) and [Dart skills](https://github.com/dart-lang/skills) into `.agents/skills` |
+| `package-skills` | Installs skills shipped by your dependencies with `dart run skills@ get --all` |
+| `update` | Updates every installed skill |
+| `rules [target]` | Adds the official hot reload rule for `claude` (CLAUDE.md), `cursor`, `copilot` or `agents` |
+| `plugin-claude`, `plugin-codex`, `plugin-antigravity` | Installs the official Dart and Flutter agent plugin |
 
-### 🧪 Comprehensive Testing Suite
-- Unit, widget, and integration testing
-- Performance profiling and analysis
-- Code coverage reporting
-- Continuous testing with file watching
+### MCP config without the menu
 
-### ⚡ Performance Testing Tools
-- Memory and CPU profiling
-- Startup performance analysis
-- Build size optimization
-- Frame rate monitoring
+```bash
+dart run cmd:ai mcp cursor   # or claude, vscode, gemini, all
+dart run cmd:ai status
+```
 
-### 🔧 Advanced Setup Utilities
-- Project templates and scaffolding
-- State management setup
-- Firebase integration
-- Environment configuration
+`cmd:ai` merges into existing config files and keeps your other servers. It never replaces a `dart` server you already set up, and it leaves invalid JSON untouched. The entry it adds:
 
-### 🖥️ Platform-Specific Tools
-- macOS: Xcode, CocoaPods, Simulator management
-- Windows: Visual Studio, MSBuild, package management
-- Cross-platform compatibility
+| Client | File | Entry |
+| :--- | :--- | :--- |
+| Claude Code | `.mcp.json` | `mcpServers.dart` |
+| Cursor | `.cursor/mcp.json` | `mcpServers.dart` |
+| VS Code (GitHub Copilot) | `.vscode/mcp.json` | `servers.dart` |
+| Gemini CLI | `.gemini/settings.json` | `mcpServers.dart` |
 
-### 🚀 Enhanced Build System
-- Interactive build options
-- Multi-platform builds
-- Build size analysis
-- Export management
+```json
+{
+  "mcpServers": {
+    "dart": {
+      "command": "dart",
+      "args": ["mcp-server"]
+    }
+  }
+}
+```
 
-## Contribution 💙
+Restart your agent afterwards, then ask it: *"Summarize the Dart and Flutter tools and skills available in this project."*
 
-You are warmly welcome for contributing **cmd** package. You may add single line scripts or batch scripts such as `cmd/build.sh`. Checkout this [contribution guide.](https://github.com/UsamaSarwar/flutter/blob/main/pub/cmd/CONTRIBUTING.md)
+## 📚 Package Skills
+
+`cmd` ships two [agent skills](https://dart.dev/ai/package-skills) in its `skills/` folder:
+
+| Skill | Teaches your agent to |
+| :--- | :--- |
+| `cmd-scripts` | Run cmd scripts non-interactively for builds, cleaning, tests, signing and deploys |
+| `cmd-ai-setup` | Add the Dart MCP server and install Flutter and Dart skills with cmd |
+
+```bash
+dart run skills@ get -p cmd
+```
+
+## 🧑🏻‍💻 Usage in VS Code
+
+- Install the [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner) extension
+- Right-click the script you want and select `Run Code`, or press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd>
+
+## 💙 Contribution
+
+Contributions are welcome, from one-line scripts to whole menus like `cmd/build.sh`. Read the [contribution guide](https://github.com/UsamaSarwar/flutter/blob/main/pub/cmd/CONTRIBUTING.md).
 
 <p align="center"> <img src="https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/assets/contribution.svg" alt="cmd contributions" /> </p>
 
@@ -212,5 +176,3 @@ You are warmly welcome for contributing **cmd** package. You may add single line
 <div align="center"><br>
 <p><a href="https://www.buymeacoffee.com/UsamaSarwar"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" width="168" alt="Buy me a Coffee ☕" /></a></p>
 </div>
-
-<br><p align="center"> <img src="https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/cmd/assets/cmd.jpg" alt="Flutter cmd package" /> </p>

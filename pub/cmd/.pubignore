@@ -1,0 +1,26 @@
+# Keep the example small: its lib, README and pubspec ship, platform folders don't.
+example/android/
+example/ios/
+example/macos/
+example/web/
+example/windows/
+example/linux/
+example/cmd/
+example/pubspec.lock
+example/.dart_tool/
+cmd.sh
+
+# README loads these from GitHub; only the pub.dev screenshot ships
+assets/cmd.jpg
+assets/coding.gif
+assets/contribution.svg
+assets/faq.png
+assets/path.png
+
+# .pubignore replaces .gitignore for pub, so repeat its entries
+.dart_tool/
+build/
+/pubspec.lock
+.DS_Store
+.idea/
+*.iml

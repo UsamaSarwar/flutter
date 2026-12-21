@@ -47,10 +47,11 @@ show_main_menu() {
     echo -e "${GREEN} 8.${NC} ${BLUE}🛠️  Platform Utilities${NC}       - Platform-specific tools"
     echo -e "${GREEN} 9.${NC} ${BLUE}⚙️  Setup & Configuration${NC}    - Project setup and configuration"
     echo -e "${GREEN}10.${NC} ${BLUE}☁️  Cloud & Deployment${NC}       - Firebase and cloud deployment"
+    echo -e "${GREEN}11.${NC} ${BLUE}🤖 AI Agents${NC}                - Dart and Flutter MCP server and skills"
     echo ""
     echo -e "${MAGENTA}0.${NC} Exit"
     echo ""
-    read -p "$(echo -e "${YELLOW}Enter your choice (0-10): ${NC}")" main_choice
+    read -p "$(echo -e "${YELLOW}Enter your choice (0-11): ${NC}")" main_choice
     
     case $main_choice in
         1) show_environment_menu ;;
@@ -63,6 +64,7 @@ show_main_menu() {
         8) show_platform_menu ;;
         9) show_setup_menu ;;
         10) show_cloud_menu ;;
+        11) show_ai_menu ;;
         0) 
             echo -e "${GREEN}👋 Goodbye!${NC}"
             exit 0
@@ -437,6 +439,16 @@ show_cloud_menu() {
     show_cloud_menu
 }
 
+# AI Agents Menu
+show_ai_menu() {
+    clear_screen
+    show_header
+    bash "$SCRIPT_DIR/ai.sh"
+    echo ""
+    read -p "Press Enter to continue..."
+    show_main_menu
+}
+
 # Show welcome message
 show_welcome() {
     clear_screen
@@ -452,6 +464,7 @@ show_welcome() {
     echo -e "${WHITE}• Build and deployment scripts${NC}"
     echo -e "${WHITE}• Testing and performance analysis${NC}"
     echo -e "${WHITE}• Platform-specific utilities${NC}"
+    echo -e "${WHITE}• AI agent setup: Dart and Flutter MCP and skills${NC}"
     echo -e "${WHITE}• And much more!${NC}"
     echo ""
     read -p "Press Enter to continue..."
@@ -476,6 +489,7 @@ main() {
             "platform") show_platform_menu ;;
             "setup") show_setup_menu ;;
             "cloud") show_cloud_menu ;;
+            "ai") show_ai_menu ;;
             *) show_main_menu ;;
         esac
     fi

@@ -1,3 +1,23 @@
+## 1.1.0
+
+### 🤖 AI Agents: Dart and Flutter MCP and Skills
+- [Added] `cmd/ai.sh`, a new menu (and dialer category 11) that sets up AI coding agents, following the official guide at docs.flutter.dev/ai/get-started
+  - Adds the Dart and Flutter MCP server (`dart mcp-server`) for Claude Code, Cursor, VS Code (GitHub Copilot) and Gemini CLI
+  - Installs the official Flutter skills (`flutter/agent-plugins`) and Dart skills (`dart-lang/skills`) into `.agents/skills`
+  - Installs skills shipped by your dependencies with `dart run skills@ get`
+  - Adds the official Flutter hot reload rule for Claude Code, Cursor, Copilot and other agents
+  - Installs the official Dart and Flutter plugin for Claude Code, Codex and Antigravity
+- [Added] `dart run cmd:ai mcp [client]` merges the MCP server into existing config files without touching other servers, and `dart run cmd:ai status` shows what is set up
+- [Added] Package skills: `cmd-scripts` and `cmd-ai-setup` teach agents how to run cmd scripts and set up MCP. Install them with `dart run skills@ get -p cmd`
+
+### 🔧 Installer
+- [Changed] `dart run cmd:install` copies the scripts bundled with your installed version instead of downloading from GitHub, so it works offline and matches the package version
+- [Fixed] Failed downloads no longer write an error page into a script file
+- [Changed] Installed scripts are marked executable
+
+### 🔨 Build
+- [Added] Android App Bundle builds export debug symbols
+
 ## 1.0.1
 Updated `example` usage and documentation for CMD package.
 
