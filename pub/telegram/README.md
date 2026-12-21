@@ -5,7 +5,6 @@
 [![Telegram](https://img.shields.io/badge/Telegram--blue?logo=telegram&logoColor=white)](https://t.me/UsamaSarwar)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp--tgreen?logo=whatsapp&logoColor=white)](https://wa.me/923100007773)
 [![Contribute Now](https://img.shields.io/badge/Contribute--blue?logo=Github&logoColor=white)](https://github.com/UsamaSarwar/flutter/blob/main/pub/cmd/CONTRIBUTING.md)
-[![Donate Now](https://img.shields.io/badge/Donate--blue?logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/UsamaSarwar)
 
 <p align="justify">
 A comprehensive Telegram utility for Flutter that provides both client-side URL schemes and server-side Bot API integration. This package enables seamless Telegram functionality including messaging, media sharing, chat management, Web App support, and complete Bot API integration - all wrapped in an easy-to-use Flutter package.
@@ -702,14 +701,6 @@ No additional setup required! URL schemes work out of the box.
 Contributions are welcome! Check out our [contribution guide](./CONTRIBUTING.md).
 
 <p align="center"> <img src="https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/telegram/assets/contribution.svg" alt="telegram contributions" /> </p>
-
-## 💝 Support
-
-<div align="center">
-<p><a href="https://www.buymeacoffee.com/UsamaSarwar"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" width="168" alt="Buy me a Coffee ☕" /></a></p>
-</div>
-
----
 
 <p align="center">Made with ❤️ in Pakistan 🇵🇰</p>
 <p align="center"> <img src="https://raw.githubusercontent.com/UsamaSarwar/flutter/main/pub/telegram/assets/flutter.jpg" alt="Flutter telegram package" /> </p>
